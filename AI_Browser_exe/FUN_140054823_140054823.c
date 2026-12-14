@@ -1,0 +1,9 @@
+// FUN_140054823 @ 140054823
+
+void FUN_140054823(undefined8 param_1,longlong param_2)
+
+{
+  __acrt_unlock(**(int **)(param_2 + 0x48));
+  return;
+}
+

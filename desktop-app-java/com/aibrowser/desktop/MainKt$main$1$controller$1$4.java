@@ -1,0 +1,14 @@
+package com.aibrowser.desktop;
+
+import com.aibrowser.desktop.security.DesktopOwnedDialogGuard;
+import kotlin.Metadata;
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.internal.CallableReference;
+import kotlin.jvm.internal.FunctionReferenceImpl;
+
+
+
+/* Location:              C:\Users\SuperUser\Videos\ai_browser\desktop-app.jar!\com\aibrowser\desktop\MainKt$main$1$controller$1$4.class
+ * Java compiler version: 17 (61.0)
+ * JD-Core Version:       1.1.3
+ */

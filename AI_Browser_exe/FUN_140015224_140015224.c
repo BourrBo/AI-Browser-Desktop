@@ -1,0 +1,60 @@
+// FUN_140015224 @ 140015224
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+undefined8 *
+FUN_140015224(undefined8 param_1,undefined8 *param_2,undefined4 *param_3,longlong param_4,
+             byte param_5,undefined8 param_6)
+
+{
+  uint uVar1;
+  int iVar2;
+  undefined2 *puVar3;
+  byte bVar4;
+  undefined1 auStackY_c8 [32];
+  undefined4 local_88;
+  undefined4 uStack_84;
+  undefined4 uStack_80;
+  undefined4 uStack_7c;
+  undefined1 local_78;
+  undefined1 local_77;
+  undefined2 local_76;
+  byte abStack_74 [12];
+  wchar_t local_68 [32];
+  ulonglong local_28;
+  
+  local_28 = DAT_140071348 ^ (ulonglong)auStackY_c8;
+  local_88 = *param_3;
+  uStack_84 = param_3[1];
+  uStack_80 = param_3[2];
+  uStack_7c = param_3[3];
+  local_78 = 0x25;
+  uVar1 = *(uint *)(param_4 + 0x18);
+  puVar3 = (undefined2 *)&local_77;
+  if ((uVar1 >> 5 & 1) != 0) {
+    puVar3 = &local_76;
+    local_77 = 0x2b;
+  }
+  if ((uVar1 & 8) != 0) {
+    *(undefined1 *)puVar3 = 0x23;
+    puVar3 = (undefined2 *)((longlong)puVar3 + 1);
+  }
+  *puVar3 = 0x3649;
+  *(undefined1 *)(puVar3 + 1) = 0x34;
+  if ((uVar1 & 0xe00) == 0x400) {
+    bVar4 = 0x6f;
+  }
+  else if ((uVar1 & 0xe00) == 0x800) {
+    bVar4 = ~((char)uVar1 << 3) & 0x20U | 0x58;
+  }
+  else {
+    bVar4 = 100;
+  }
+  *(byte *)((longlong)puVar3 + 3) = bVar4;
+  *(undefined1 *)(puVar3 + 2) = 0;
+  iVar2 = FID_conflict__sprintf_p(local_68,0x40,(wchar_t *)&local_78,param_6);
+  FUN_140014588(param_1,param_2,(undefined8 *)&local_88,param_4,param_5,(char *)local_68,
+                (longlong)iVar2);
+  return param_2;
+}
+

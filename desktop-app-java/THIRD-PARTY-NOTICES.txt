@@ -1,0 +1,49 @@
+AI Browser Desktop third-party notices
+======================================
+
+This distribution includes the following upstream software:
+
+* Microsoft.Web.WebView2 1.0.4129.50 SDK, licensed under the MIT License. The
+  Evergreen WebView2 Runtime is a separately installed Microsoft component and is
+  not redistributed by this package.
+  https://www.nuget.org/packages/Microsoft.Web.WebView2/1.0.4129.50
+* Compose Multiplatform, licensed under Apache License 2.0.
+  https://github.com/JetBrains/compose-multiplatform
+* Kotlin, Kotlin Coroutines, and Kotlin Serialization, licensed under Apache License 2.0.
+  https://github.com/JetBrains/kotlin
+* Material 3 for Compose, licensed under Apache License 2.0.
+  https://github.com/JetBrains/compose-multiplatform-core
+* Java Chromium Embedded Framework (JCEF), licensed under a BSD-style license.
+  https://bitbucket.org/chromiumembedded/java-cef/
+* jcefmaven, licensed under Apache License 2.0.
+  https://github.com/jcefmaven/jcefmaven
+* Chromium Embedded Framework and Chromium. Their applicable license and third-party
+  notices are carried by the pinned JCEF native distribution.
+  https://chromiumembedded.github.io/cef/
+* ZXing 3.5.4, licensed under Apache License 2.0.
+  https://github.com/zxing/zxing
+* OkHttp and Okio 5.5.0, licensed under Apache License 2.0.
+  https://square.github.io/okhttp/
+* LiteRT-LM 0.16.1, licensed under Apache License 2.0.
+  https://github.com/google-ai-edge/LiteRT-LM
+* Qwen3-0.6B no-think INT4 LiteRT model, licensed under Apache License 2.0. The full
+  model license and notice are bundled as models/LICENSE.Qwen3.txt and
+  models/NOTICE.Qwen3.txt.
+  https://huggingface.co/Qwen/Qwen3-0.6B
+* JNA 5.19.1, used under its Apache License 2.0 option.
+  https://github.com/java-native-access/jna
+* Tesseract OCR 5.5.3, Leptonica 1.87.0, and JavaCPP Presets 1.5.14. Applicable upstream
+  license texts are included by their runtime artifacts.
+  https://github.com/tesseract-ocr/tesseract
+  https://github.com/bytedeco/javacpp-presets
+* English tessdata_fast 4.1.0 language data, licensed under Apache License 2.0.
+  https://github.com/tesseract-ocr/tessdata_fast
+* OpenCV 4.14.0 JavaCPP Preset, licensed under Apache License 2.0. Only the Windows
+  x86_64 native runtime is packaged.
+  https://github.com/bytedeco/javacpp-presets/tree/master/opencv
+* Apache PDFBox 3.0.8, FontBox, and Apache Commons Logging, licensed under Apache
+  License 2.0. PDFBox is used only for bounded local PDF extraction and rendering.
+  https://pdfbox.apache.org/
+
+The packaged Java runtime also contains its upstream legal directory. Copyrights and
+trademarks remain the property of their respective owners.

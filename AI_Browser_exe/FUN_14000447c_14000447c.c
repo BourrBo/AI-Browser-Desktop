@@ -1,0 +1,13 @@
+// FUN_14000447c @ 14000447c
+
+undefined8 * FUN_14000447c(undefined8 *param_1,uint param_2)
+
+{
+  *param_1 = std::exception::vftable;
+  __std_exception_destroy(param_1 + 1);
+  if ((param_2 & 1) != 0) {
+    thunk_FUN_14002d0c8(param_1);
+  }
+  return param_1;
+}
+

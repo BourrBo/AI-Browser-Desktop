@@ -1,0 +1,11 @@
+Qwen3-0.6B INT4 model notice
+
+Base model: Qwen/Qwen3-0.6B
+LiteRT-LM conversion: litert-community/Qwen3-0.6B-int4
+Variant: no-think, dynamic INT4 block size 32, 1,280-token KV cache
+Bundled file: qwen3_0.6b_nothink_q4_block32_ekv1280.litertlm
+Size: 347,251,840 bytes
+SHA-256: 2DF6821EC12702DAFD33915E7A1A1ADC7C4B053F3672FD9555DFAF3A114C4139
+
+The model and conversion are distributed under the Apache License 2.0. The full license is bundled as
+LICENSE.Qwen3.txt. This application runs the model locally; no prompt or generated response is sent to its authors.

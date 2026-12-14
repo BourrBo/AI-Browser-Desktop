@@ -1,0 +1,2 @@
+*.litertlm filter=lfs diff=lfs merge=lfs -text
+desktop-app-java/models/*.litertlm filter=lfs diff=lfs merge=lfs -text
